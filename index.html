@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>校享食光 - 校园外卖</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#4096FF',
+            orange: '#FF954F',
+            green: '#66CC99',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body>
+<!-- 顶部导航 -->
+<header class="bg-primary text-white px-4 py-3 sticky top-0 z-50">
+  <div class="flex items-center justify-between gap-3">
+    <h1 class="text-lg font-bold">校享食光</h1>
+    <div class="flex-1 bg-white rounded-full px-3 py-1 text-black text-sm">搜索食堂、菜品</div>
+    <div class="flex gap-4 text-base">
+      <span>🛒</span>
+      <span>消息</span>
+    </div>
+  </div>
+</header>
+
+<!-- 轮播Banner -->
+<div class="p-4">
+  <div class="bg-orange rounded-xl h-36 flex items-center justify-center text-white text-xl card-shadow">
+    开学季全场满10减5，免配送费
+  </div>
+</div>
+
+<!-- 快捷功能入口 -->
+<div class="bg-white mx-4 rounded-xl p-4 card-shadow">
+  <div class="grid grid-cols-4 gap-4 text-center text-sm">
+    <div>🍚<p class="mt-1">食堂专区</p></div>
+    <div>🧋<p class="mt-1">奶茶饮品</p></div>
+    <div>🍉<p class="mt-1">水果生鲜</p></div>
+    <div>🍫<p class="mt-1">超市零食</p></div>
+    <div>💊<p class="mt-1">药品配送</p></div>
+    <div>🌙<p class="mt-1">深夜夜宵</p></div>
+    <div>👥<p class="mt-1">拼单团购</p></div>
+    <div>📦<p class="mt-1">校园跑腿</p></div>
+  </div>
+</div>
+
+<!-- 优惠券区域 -->
+<div class="p-4">
+  <h2 class="font-bold mb-3">限时优惠券</h2>
+  <div class="flex gap-3 overflow-x-auto pb-2">
+    <div class="coupon-box w-36 p-3 shrink-0">
+      <p class="text-xl font-bold">满10减5</p>
+      <p class="text-xs opacity-80">全场通用</p>
+      <button class="mt-2 bg-white text-orange text-xs px-2 py-1 rounded">立即领取</button>
+    </div>
+    <div class="coupon-box w-36 p-3 shrink-0">
+      <p class="text-xl font-bold">免配送券</p>
+      <p class="text-xs opacity-80">单次使用</p>
+      <button class="mt-2 bg-white text-orange text-xs px-2 py-1 rounded">立即领取</button>
+    </div>
+  </div>
+</div>
+
+<!-- 校内食堂专区 -->
+<div class="mx-4 bg-white rounded-xl p-4 card-shadow mb-4">
+  <div class="flex justify-between items-center mb-3">
+    <h2 class="font-bold">校内食堂专区</h2>
+    <span class="text-primary text-sm">更多 ></span>
+  </div>
+  <div class="flex gap-3 overflow-x-auto">
+    <div class="w-40 shrink-0 border rounded-lg overflow-hidden">
+      <div class="h-24 bg-gray-200 skeleton"></div>
+      <div class="p-2 text-sm">
+        <p class="font-medium">第一食堂</p>
+        <p class="text-green text-xs">10分钟送达</p>
+        <p class="text-gray-500 text-xs">起送 ¥8</p>
+      </div>
+    </div>
+    <div class="w-40 shrink-0 border rounded-lg overflow-hidden">
+      <div class="h-24 bg-gray-200 skeleton"></div>
+      <div class="p-2 text-sm">
+        <p class="font-medium">第二食堂</p>
+        <p class="text-green text-xs">12分钟送达</p>
+        <p class="text-gray-500 text-xs">起送 ¥10</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 人气推荐 -->
+<div class="mx-4 bg-white rounded-xl p-4 card-shadow mb-4">
+  <h2 class="font-bold mb-3">人气推荐商户</h2>
+  <div class="space-y-4">
+    <div class="flex gap-3">
+      <div class="w-24 h-20 bg-gray-200 skeleton rounded"></div>
+      <div class="flex-1">
+        <p class="font-medium">黄焖鸡米饭</p>
+        <div class="text-xs text-gray-500 flex gap-2">
+          <span>⭐4.8</span>
+          <span>月售320</span>
+          <span>配送15分钟</span>
+        </div>
+        <p class="text-orange text-xs mt-1">满15减6 | 新店特惠</p>
+      </div>
+    </div>
+    <div class="flex gap-3">
+      <div class="w-24 h-20 bg-gray-200 skeleton rounded"></div>
+      <div class="flex-1">
+        <p class="font-medium">鲜果奶茶店</p>
+        <div class="text-xs text-gray-500 flex gap-2">
+          <span>⭐4.9</span>
+          <span>月售560</span>
+          <span>配送10分钟</span>
+        </div>
+        <p class="text-orange text-xs mt-1">满8减3</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 底部导航 -->
+<div class="tab-bar">
+  <a href="index.html" class="tab-item active">
+    <span class="text-xl">🏠</span>
+    <span>首页</span>
+  </a>
+  <a href="shop.html" class="tab-item">
+    <span class="text-xl">🍱</span>
+    <span>点餐</span>
+  </a>
+  <a href="order.html" class="tab-item">
+    <span class="text-xl">📋</span>
+    <span>订单</span>
+  </a>
+  <a href="mine.html" class="tab-item">
+    <span class="text-xl">👤</span>
+    <span>我的</span>
+  </a>
+</div>
+
+<script>
+// 简单轮播、交互逻辑演示
+console.log("校园外卖首页加载完成");
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>黄焖鸡米饭 - 店铺</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script>
+    tailwind.config = {theme:{extend:{colors:{primary:'#4096FF',orange:'#FF954F',green:'#66CC99'}}}}
+  </script>
+</head>
+<body>
+<!-- 店铺头部 -->
+<div class="h-40 bg-gray-200 skeleton relative">
+  <div class="absolute left-3 top-3 text-white text-xl">←</div>
+</div>
+<div class="bg-white p-4 -mt-6 relative rounded-t-xl">
+  <h2 class="text-xl font-bold">黄焖鸡米饭(校内二店)</h2>
+  <div class="text-sm text-gray-500 flex gap-3 mt-1">
+    <span>⭐4.8</span>
+    <span>月售320</span>
+    <span>配送15分钟</span>
+  </div>
+  <div class="text-orange text-sm mt-2 flex gap-2">
+    <span class="border border-orange px-1 rounded text-xs">满15减6</span>
+    <span class="border border-orange px-1 rounded text-xs">新店特惠</span>
+  </div>
+</div>
+
+<!-- 菜品区域 -->
+<div class="flex mt-2 bg-white">
+  <!-- 左侧分类 -->
+  <div class="w-28 bg-gray-50 shrink-0 text-sm">
+    <div class="py-4 text-center bg-white text-primary border-l-2 border-primary">热销</div>
+    <div class="py-4 text-center text-gray-500">主食</div>
+    <div class="py-4 text-center text-gray-500">小吃</div>
+    <div class="py-4 text-center text-gray-500">饮品</div>
+  </div>
+  <!-- 右侧菜品 -->
+  <div class="flex-1 p-3">
+    <div class="flex gap-3 mb-4">
+      <div class="w-20 h-16 skeleton rounded"></div>
+      <div class="flex-1">
+        <p class="font-medium">招牌黄焖鸡</p>
+        <p class="text-xs text-gray-500">鸡肉+土豆+金针菇</p>
+        <div class="flex justify-between items-center mt-1">
+          <span class="text-orange font-bold">¥16</span>
+          <button class="w-6 h-6 rounded-full bg-orange text-white">+</button>
+        </div>
+      </div>
+    </div>
+    <div class="flex gap-3 mb-4">
+      <div class="w-20 h-16 skeleton rounded"></div>
+      <div class="flex-1">
+        <p class="font-medium">黄焖排骨</p>
+        <p class="text-xs text-gray-500">排骨配菜</p>
+        <div class="flex justify-between items-center mt-1">
+          <span class="text-orange font-bold">¥18</span>
+          <button class="w-6 h-6 rounded-full bg-orange text-white">+</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 悬浮购物车 -->
+<div class="cart-fixed">
+  <div class="flex items-center gap-2">
+    <span class="w-8 h-8 rounded-full bg-orange text-white flex items-center justify-center">🛒</span>
+    <span>已选1件</span>
+  </div>
+  <div>
+    <span class="text-orange font-bold">合计 ¥16</span>
+    <a href="settle.html" class="ml-3 bg-orange text-white px-4 py-2 rounded-full text-sm">去结算</a>
+  </div>
+</div>
+
+<!-- 底部导航 -->
+<div class="tab-bar">
+  <a href="index.html" class="tab-item">
+    <span class="text-xl">🏠</span><span>首页</span>
+  </a>
+  <a href="shop.html" class="tab-item active">
+    <span class="text-xl">🍱</span><span>点餐</span>
+  </a>
+  <a href="order.html" class="tab-item">
+    <span class="text-xl">📋</span><span>订单</span>
+  </a>
+  <a href="mine.html" class="tab-item">
+    <span class="text-xl">👤</span><span>我的</span>
+  </a>
+</div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>确认订单</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script>tailwind.config={theme:{extend:{colors:{primary:'#4096FF',orange:'#FF954F'}}}}</script>
+</head>
+<body>
+<header class="bg-white px-4 py-3 flex items-center border-b">
+  <span class="text-lg mr-4">←</span>
+  <h1 class="text-lg font-bold">确认订单</h1>
+</header>
+
+<!-- 收货地址 -->
+<div class="mx-4 mt-4 bg-white rounded-xl p-4 card-shadow">
+  <div class="flex justify-between">
+    <div>
+      <p class="font-medium">张三 138****1234</p>
+      <p class="text-sm text-gray-500 mt-1">3号宿舍楼 402室</p>
+    </div>
+    <span class="text-gray-400">></span>
+  </div>
+</div>
+
+<!-- 菜品清单 -->
+<div class="mx-4 mt-4 bg-white rounded-xl p-4 card-shadow">
+  <h3 class="font-medium mb-3">黄焖鸡米饭(校内二店)</h3>
+  <div class="flex justify-between items-center mb-2">
+    <span>招牌黄焖鸡 ×1</span>
+    <span>¥16</span>
+  </div>
+  <div class="border-t pt-3 mt-3">
+    <div class="flex justify-between text-sm text-gray-500">
+      <span>菜品总价</span><span>¥16</span>
+    </div>
+    <div class="flex justify-between text-sm text-gray-500 mt-1">
+      <span>配送费</span><span>¥2</span>
+    </div>
+    <div class="flex justify-between text-sm text-orange mt-1">
+      <span>优惠券抵扣</span><span>-¥5</span>
+    </div>
+    <div class="flex justify-between font-bold mt-2 pt-2 border-t">
+      <span>实付</span><span class="text-orange">¥13</span>
+    </div>
+  </div>
+</div>
+
+<!-- 备注 -->
+<div class="mx-4 mt-4 bg-white rounded-xl p-4 card-shadow">
+  <input type="text" placeholder="备注口味、不要香菜等" class="w-full outline-none text-sm">
+</div>
+
+<!-- 支付方式 -->
+<div class="mx-4 mt-4 bg-white rounded-xl p-4 card-shadow">
+  <h3 class="font-medium mb-3">选择支付方式</h3>
+  <div class="flex items-center gap-2 mb-3">
+    <span class="w-5 h-5 rounded-full border-2 border-orange bg-orange"></span>
+    <span>微信支付</span>
+  </div>
+  <div class="flex items-center gap-2">
+    <span class="w-5 h-5 rounded-full border"></span>
+    <span>支付宝校园支付</span>
+  </div>
+</div>
+
+<!-- 底部提交订单 -->
+<div class="fixed bottom-0 left-0 w-full bg-white p-4 flex justify-between items-center border-t">
+  <div>
+    <span>实付：</span>
+    <span class="text-orange text-xl font-bold">¥13</span>
+  </div>
+  <a href="order.html" class="bg-orange text-white px-8 py-2 rounded-full">提交订单</a>
+</div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script>tailwind.config={theme:{extend:{colors:{primary:'#4096FF',orange:'#FF954F'}}}}</script>
+</head>
+<body>
+<!-- 个人头部 -->
+<div class="bg-primary p-6 text-white">
+  <div class="flex items-center gap-4">
+    <div class="w-16 h-16 rounded-full bg-white/30 flex items-center justify-center text-3xl">👤</div>
+    <div>
+      <h2 class="text-xl font-bold">在校学生</h2>
+      <p class="text-sm opacity-80">学号登录 · 普通会员</p>
+    </div>
+  </div>
+  <div class="flex justify-around mt-6 text-center">
+    <div>
+      <p class="text-xl font-bold">3</p>
+      <p class="text-xs opacity-80">优惠券</p>
+    </div>
+    <div>
+      <p class="text-xl font-bold">¥12.5</p>
+      <p class="text-xs opacity-80">账户余额</p>
+    </div>
+    <div>
+      <p class="text-xl font-bold">6</p>
+      <p class="text-xs opacity-80">收藏商户</p>
+    </div>
+  </div>
+</div>
+
+<!-- 订单快捷栏 -->
+<div class="mx-4 -mt-4 bg-white rounded-xl p-4 card-shadow relative z-10">
+  <div class="flex justify-between mb-3">
+    <h3 class="font-bold">我的订单</h3>
+    <span class="text-gray-400 text-sm">全部订单 ></span>
+  </div>
+  <div class="flex justify-around text-center text-sm">
+    <div>🕒<p class="mt-1">待付款</p></div>
+    <div>🚴<p class="mt-1">配送中</p></div>
+    <div>✅<p class="mt-1">已完成</p></div>
+    <div>↩️<p class="mt-1">退款售后</p></div>
+  </div>
+</div>
+
+<!-- 功能菜单 -->
+<div class="mx-4 mt-4 bg-white rounded-xl card-shadow overflow-hidden">
+  <div class="p-4 flex justify-between border-b">
+    <span>收货地址管理</span><span class="text-gray-400">></span>
+  </div>
+  <div class="p-4 flex justify-between border-b">
+    <span>校园跑腿订单</span><span class="text-gray-400">></span>
+  </div>
+  <div class="p-4 flex justify-between border-b">
+    <span>客服反馈 & 投诉</span><span class="text-gray-400">></span>
+  </div>
+  <div class="p-4 flex justify-between">
+    <span>系统设置</span><span class="text-gray-400">></span>
+  </div>
+</div>
+
+<!-- 底部导航 -->
+<div class="tab-bar">
+  <a href="index.html" class="tab-item">
+    <span class="text-xl">🏠</span><span>首页</span>
+  </a>
+  <a href="shop.html" class="tab-item">
+    <span class="text-xl">🍱</span><span>点餐</span>
+  </a>
+  <a href="order.html" class="tab-item">
+    <span class="text-xl">📋</span><span>订单</span>
+  </a>
+  <a href="mine.html" class="tab-item active">
+    <span class="text-xl">👤</span><span>我的</span>
+  </a>
+</div>
+</body>
+</html>
